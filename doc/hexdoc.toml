@@ -1,6 +1,6 @@
 modid = "mediaworks"
 book = "mediaworks:mediaworksbook"
-default_lang = "en_us"
+default_lang = "ru_ru"
 default_branch = "main"
 
 resource_dirs = [  # top takes priority

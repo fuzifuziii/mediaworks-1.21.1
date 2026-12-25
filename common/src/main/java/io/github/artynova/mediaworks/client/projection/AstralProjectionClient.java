@@ -67,9 +67,15 @@ public class AstralProjectionClient {
     }
 
     /**
-     * Renders the player's astral body.
+     * Renders the stationary physical body and, in third person, the astral self.
+     *
+     * The camera is moved to a separate client-only player entity during the
+     * projection. The real player is therefore rendered explicitly here so
+     * that the body and its normal nameplate remain visible at the casting
+     * position, including from first person.
      */
     public static void renderAstralBody(MatrixStack matrixStack, WorldRenderer worldRenderer, Camera camera, float tickDelta, VertexConsumerProvider consumers) {
+        RenderUtils.renderPlayerEntity(CLIENT.player, matrixStack, worldRenderer, camera, tickDelta, consumers, true);
         if (camera.isThirdPerson()) {
             RenderUtils.renderPlayerEntity(astralCamera, matrixStack, worldRenderer, camera, tickDelta, consumers);
         }

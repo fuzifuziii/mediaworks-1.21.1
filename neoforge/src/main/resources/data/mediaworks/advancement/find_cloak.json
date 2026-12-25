@@ -1,0 +1,17 @@
+{
+  "parent": "hexcasting:root",
+  "criteria": {"magic_cloak": {
+    "trigger": "minecraft:inventory_changed",
+    "conditions": {"items": [{"items": "mediaworks:magic_cloak"}]}
+  }},
+  "display": {
+    "announce_to_chat": true,
+    "description": {"translate": "advancements.mediaworks.find_cloak.description"},
+    "frame": "goal",
+    "hidden": false,
+    "icon": {"id": "mediaworks:magic_cloak"},
+    "show_toast": true,
+    "title": {"translate": "advancements.mediaworks.find_cloak"}
+  },
+  "requirements": [["magic_cloak"]]
+}

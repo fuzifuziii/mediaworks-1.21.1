@@ -1,5 +1,8 @@
 # Mediaworks
 
+> **Minecraft 1.21.1 / NeoForge: перенос в работе. Сборка и серверные проверки проходят; клиент пока не проверен.**
+> Текущее состояние, проверки и оставшиеся задачи: [PORTING.md](PORTING.md).
+
 A [Hex Casting](https://github.com/gamma-delta/HexMod) addon with miscellaneous additions and quality-of-life
 improvements, aiming to diversify the Hex Casting experience.
 

@@ -1,0 +1,17 @@
+{
+  "pools": [{
+    "rolls": 1,
+    "entries": [
+      {"type": "minecraft:item", "name": "mediaworks:magic_cloak"},
+      {"type": "minecraft:item", "name": "mediaworks:magic_cloak", "functions": [
+        {"function": "minecraft:set_components", "components": {"minecraft:dyed_color": {"rgb": 4346650}}}
+      ]},
+      {"type": "minecraft:item", "name": "mediaworks:magic_cloak", "functions": [
+        {"function": "minecraft:set_components", "components": {"minecraft:dyed_color": {"rgb": 5016222}}}
+      ]},
+      {"type": "minecraft:item", "name": "mediaworks:magic_cloak", "functions": [
+        {"function": "minecraft:set_components", "components": {"minecraft:dyed_color": {"rgb": 8863803}}}
+      ]}
+    ]
+  }]
+}

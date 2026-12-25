@@ -23,11 +23,19 @@ public class RenderUtils {
     private static final Random RANDOM = new Random();
 
     public static void renderPlayerEntity(PlayerEntity player, MatrixStack matrixStack, WorldRenderer worldRenderer, Camera camera, float tickDelta, VertexConsumerProvider consumers) {
+        renderPlayerEntity(player, matrixStack, worldRenderer, camera, tickDelta, consumers, false);
+    }
+
+    public static void renderPlayerEntity(PlayerEntity player, MatrixStack matrixStack, WorldRenderer worldRenderer, Camera camera, float tickDelta, VertexConsumerProvider consumers, boolean forceVisible) {
         matrixStack.push();
         player.lastRenderX = player.prevX;
         player.lastRenderY = player.prevY;
         player.lastRenderZ = player.prevZ;
-        ((WorldRendererAccessor) worldRenderer).callRenderEntity(player, camera.getPos().x, camera.getPos().y, camera.getPos().z, tickDelta, matrixStack, consumers);
+        if (forceVisible) {
+            ((WorldRendererAccessor) worldRenderer).mediaworks$renderEntityForced(player, camera.getPos().x, camera.getPos().y, camera.getPos().z, tickDelta, matrixStack, consumers);
+        } else {
+            ((WorldRendererAccessor) worldRenderer).callRenderEntity(player, camera.getPos().x, camera.getPos().y, camera.getPos().z, tickDelta, matrixStack, consumers);
+        }
         matrixStack.pop();
     }
 
